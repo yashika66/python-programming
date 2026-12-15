@@ -1,0 +1,34 @@
+
+d = {"Name": "Vijaya", "Age": 19, "Course": "BSc"}
+
+print("Original Dictionary:", d)
+
+print("Length:", len(d))
+
+print("Keys:", d.keys())
+
+print("Values:", d.values())
+
+print("Items:", d.items())
+
+print("Name:", d.get("Name"))
+
+d["Department"] = "Computer Science"
+print("After Adding:", d)
+
+d["Age"] = 20
+print("After Updating:", d)
+
+d.pop("Course")
+print("After Removing:", d)
+
+print("Check Name:", "Name" in d)
+
+print("Dictionary Keys and Values:")
+
+for key, value in d.items():
+    print(key, ":", value)
+
+d.clear()
+print("After Clear:", d)
+
